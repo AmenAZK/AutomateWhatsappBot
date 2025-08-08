@@ -1,0 +1,40 @@
+{
+  "name": "automate-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "A powerful WhatsApp bot that automatically sends welcome messages and files to new group members",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node working-bot.js",
+    "simple": "node simple-bot.js",
+    "test": "node test-bot.js",
+    "persistent": "node persistent-bot.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "automation",
+    "welcome",
+    "group",
+    "files",
+    "messaging",
+    "nodejs"
+  ],
+  "author": "AmenAZK",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AmenAZK/AutomateWhatsappBot.git"
+  },
+  "bugs": { 
+    "url": "https://github.com/AmenAZK/AutomateWhatsappBot/issues"
+  },
+  "homepage": "https://github.com/AmenAZK/AutomateWhatsappBot#readme",
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
